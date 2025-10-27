@@ -1,0 +1,6 @@
+ktor:
+    application:
+        modules:
+            - ru.spliterash.dockerPortDiscovery.DockerPortDiscoveryApplicationKt.module
+    deployment:
+        port: 8080
